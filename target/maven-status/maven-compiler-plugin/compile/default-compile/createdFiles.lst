@@ -1,0 +1,3 @@
+com\example\login\LoginServlet.class
+com\example\userinfo\UserInfoServlet.class
+com\example\welcome\WelcomeServlet.class
